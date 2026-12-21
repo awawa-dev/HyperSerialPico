@@ -670,6 +670,6 @@ volatile bool DmaClient::isDmaBusy = false;
 typedef NeopixelType<NeopixelSubtype::ws2812b, 650, ColorGrb32> ws2812;
 typedef NeopixelType<NeopixelSubtype::sk6812, 450, ColorGrbw> sk6812;
 typedef NeopixelParallelType<NeopixelSubtype::ws2812b, 300, ColorGrb> ws2812p;
-typedef NeopixelParallelType<NeopixelSubtype::sk6812, 80, ColorGrbw> sk6812p;
+typedef NeopixelParallelType<NeopixelSubtype::sk6812, 300, ColorGrbw> sk6812p;
 typedef DotstarType<100, ColorDotstartBgr> apa102;
 typedef Ws2801Type<500, ColorRgb> ws2801;
